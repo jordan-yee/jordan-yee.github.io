@@ -1,0 +1,23 @@
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem;
+  font: 1.0625rem/1.6 system-ui, sans-serif;
+}
+
+h1 {
+  line-height: 1.2;
+}
+
+nav,
+footer {
+  font-size: 0.9375rem;
+}
+
+footer {
+  margin-top: 3rem;
+}
